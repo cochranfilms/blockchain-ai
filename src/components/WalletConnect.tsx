@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { Wallet, ExternalLink, CheckCircle, Zap, Coins, Sparkles, Shield } from 'lucide-react';
+import { Wallet, ExternalLink, CheckCircle, Zap, Coins, Sparkles, Shield, Loader2 } from 'lucide-react';
 import { MOCK_WALLET_BALANCE } from '@/lib/mockData';
 import toast from 'react-hot-toast';
 
